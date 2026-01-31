@@ -129,6 +129,7 @@ heroku logs -t -a nome-do-seu-app
 ## 🔄 Integração Contínua com GitHub Actions
 
 O projeto está configurado para deploy automático a cada commit na branch `main` ou `master`.
+Workflow de deploy: `.github/workflows/deploy.yml`.
 
 ### Configurar Secrets no GitHub
 
